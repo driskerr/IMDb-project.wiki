@@ -10,3 +10,4 @@ With at least 5,000 votes: [8,761](http://www.imdb.com/search/title?count=100&la
 
 CRITERA FOR TOP 250:
 ANY LANGUAGE with at least 25,000 votes: [4,295](http://www.imdb.com/search/title?count=100&num_votes=25000,&title_type=feature&view=simple&sort=num_votes,desc)
+Note: only 253 are foreign
